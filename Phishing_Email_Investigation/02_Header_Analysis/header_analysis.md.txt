@@ -1,0 +1,25 @@
+Header Analysis Findings:
+
+1. Email Identity:
+The email claims to be sent from "Microsoft account team" using the address
+no-reply@access-accsecurity.com, which is not an official Microsoft domain.
+
+2. Authentication Results:
+SPF: None
+DKIM: None
+DMARC: Permanent Error
+
+The absence of SPF and DKIM, along with a DMARC permanent error, indicates that
+the email failed standard email authentication checks and is likely spoofed.
+
+3. Subject Line Analysis:
+The subject "Microsoft account unusual sign-in activity" is designed to create
+urgency and fear, which is a common phishing tactic.
+
+4. Mail Flow Observation:
+The message passed through Microsoft Outlook protection servers, indicating that
+it was flagged and analyzed by email security systems.
+
+Conclusion:
+Based on failed authentication mechanisms and sender domain impersonation, this
+email is classified as a phishing attempt.

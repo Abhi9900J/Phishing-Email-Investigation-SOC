@@ -1,0 +1,4 @@
+Type: URL
+Value: hxxp://thebandalisty[.]com/track/o43062rdzGz18708448Gdrw1821750fYo33632dSjh176
+Confidence: High
+Source: VirusTotal (6/98 vendors – Phishing)

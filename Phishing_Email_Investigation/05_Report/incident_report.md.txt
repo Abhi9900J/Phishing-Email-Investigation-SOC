@@ -1,0 +1,17 @@
+Incident Type: Phishing Email
+
+Summary:
+An email impersonating a legitimate organization was analyzed. Header analysis revealed authentication failures (DMARC permerror). The email contained a hidden tracking URL used for user interaction monitoring.
+
+URL analysis via VirusTotal showed multiple security vendors classifying the link as phishing. Based on the findings, the email is confirmed as malicious.
+
+Impact:
+Potential credential harvesting and user tracking.
+
+Action Taken:
+- URL identified and classified as malicious
+- IOC documented
+- Email recommended for blocking and user awareness
+
+Final Verdict:
+Confirmed Phishing
